@@ -1,5 +1,7 @@
 Welcome to the LM-3 wiki!
 
+The canonical source for all things about the Lisp Machine should be documented in the [Chinual][https://lm-3.github.io/chinual.html], if they are not then it is a bug!
+
 * [The MCR File format.](https://github.com/LM-3/sys/blob/master/lmdoc/mcrdoc.text)
 * [Programming Documentation on the I/O Board](https://github.com/LM-3/sys/blob/master/lmdoc/iob.text)
 * [Programming the Disk Controller](https://github.com/LM-3/sys/blob/master/lmdoc/disk.text)
